@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An independent Coca-Cola campaign demo. Explore Original Taste, Zero Sugar, and Diet Coke.">
+  <meta name="theme-color" content="#f6f1e8">
+  <title>Coca-Cola | The good kind of loud</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="#top" aria-label="Coca-Cola demo home">Coca-Cola</a>
+    <nav aria-label="Main navigation">
+      <a href="#lineup">The lineup</a>
+      <a href="#moments">Coke moments</a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art">
+        <img src="assets/hero.webp" width="1536" height="1024" alt="An ice-cold Coca-Cola can surrounded by splashing cola and ice" fetchpriority="high">
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true"></span> The Coca-Cola lineup</p>
+        <h1 id="hero-title">The good<br>kind of loud.</h1>
+        <p class="hero-description">The crack of the tab. The first fizzy sip. Some things are worth turning up.</p>
+        <a class="pill" href="#lineup">Explore the lineup <span aria-hidden="true">↘</span></a>
+      </div>
+    </section>
+
+    <section class="lineup" id="lineup" aria-labelledby="lineup-title">
+      <div class="section-heading">
+        <h2 id="lineup-title">Find your fizz.</h2>
+        <p>Three takes on cola. Pick the one that sounds like you.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/original.webp" width="864" height="700" alt="Red Coca-Cola Original Taste can" loading="lazy">
+          <div class="card-body">
+            <h3>Original Taste</h3>
+            <p>The classic red can.</p>
+            <button class="card-button" type="button" aria-label="Explore Original Taste" aria-haspopup="dialog" data-product="original"><span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/zero.webp" width="864" height="700" alt="Black Coca-Cola Zero Sugar can" loading="lazy">
+          <div class="card-body">
+            <h3>Zero Sugar</h3>
+            <p>Bold cola flavor, zero sugar.</p>
+            <button class="card-button" type="button" aria-label="Explore Zero Sugar" aria-haspopup="dialog" data-product="zero"><span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/diet.webp" width="864" height="700" alt="Silver Diet Coke can" loading="lazy">
+          <div class="card-body">
+            <h3>Diet Coke</h3>
+            <p>A crisp cola in a silver can.</p>
+            <button class="card-button" type="button" aria-label="Explore Diet Coke" aria-haspopup="dialog" data-product="diet"><span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="moments" id="moments" aria-labelledby="moments-title">
+      <h2 id="moments-title">Here’s to the little moments.</h2>
+      <p>Pizza with friends. A break between classes. The first cold sip after a long day. Good moments don’t have to be big.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>Independent classroom demo. Coca-Cola and Diet Coke are trademarks of their respective owners.</p>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+
+  <dialog class="product-dialog" aria-labelledby="product-title">
+    <form method="dialog">
+      <button class="card-button" type="submit" aria-label="Close product details" autofocus><span aria-hidden="true">×</span></button>
+    </form>
+    <img id="product-image" src="assets/original.webp" width="864" height="700" alt="" loading="lazy">
+    <div class="product-copy">
+      <h2 id="product-title"></h2>
+      <p id="product-description"></p>
+    </div>
+  </dialog>
+</body>
+</html>
